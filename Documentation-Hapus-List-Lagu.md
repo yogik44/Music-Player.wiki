@@ -1,10 +1,10 @@
 # Music Player
 
-**Delete**
-* [Delete Satu-Persatu](#delete-satu-persatu)
-* [Delete Semua](#delete-semua)
+**Hapus**
+* [Hapus Satu-Persatu](#hapus-satu-persatu)
+* [Hapus Semua](#hapus-semua)
 
-### Delete Satu Persatu
+### Hapus Satu Persatu
 asddddddddddddddddddddddddddddddddddddddcdvcjoujonewwwwwwwwwwwww
 dvjneeeeeeeeeeeeevnaaaaaaaaaaaaaaaaaaaaa
 ajvvvvvvvvvvvvvvvvvvvvvvvvawdas
@@ -13,7 +13,7 @@ sad
 asdasdas
 dasdsa
 
-### Delete Semua
+### Hapus Semua
 dvjneeeeeeeeeeeeevnaaaaaaaaaaaaaaaaaaaaa
 ajvvvvvvvvvvvvvvvvvvvvvvvvawdas
 asdasda
