@@ -1,10 +1,10 @@
 # Music Player
 
-**MENU**
 **Delete**
-* Delete Satu-Persata
-* Delete Semua
+* [Delete Satu-Persatu](#Delete Satu-Persatu)
+* [Delete Semua](#Delete Semua)
 
-[Foo](#foo)
+### Delete Satu-Persatu
 
-# Foo
+## Delete Semua
+
