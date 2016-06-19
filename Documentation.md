@@ -1,8 +1,17 @@
 # Music Player
 
+**Documentation**
+
+* [Overview](#overview)
+* [Open Lagu](#open-lagu)
 * [Hapus](#hapus)
   * [Hapus Satu-Persatu](#hapus-satu-persatu)
   * [Hapus Semua](#hapus-semua)
+
+
+### Overview
+
+### Open Lagu
 
 ### Hapus
 ### Hapus Satu Persatu
