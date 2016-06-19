@@ -10,8 +10,8 @@
 
 
 ### Overview
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Music Player ini adalah suatu software untuk memutar music, Music Player ini mendukung format : .mp3, .wma, .acc, .wav, .snd, .sif, dan .midi. Music Player ini menggunakan file sebagai databasenya sehingga bisa dijalankan tanpa menggunakan software database lainnya
-<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Music Player ini terdiri dari 3 bagian yaitu : atas, tengah, dan bawah. Di bagian atas terdiri button open, stop, Clear All, minimaze, dan Close. Sedangkan bagian tengah hanya terdapat list lagu dari lagu yang di open. Pada bagian bawah terdiri dari button Shuffle, Repeat, Open Pause Next, Previous, dan volume, pada bagian ini bisa disebut juga bagian inti dari Music Player ini.
+Music Player ini adalah suatu software untuk memutar music, Music Player ini mendukung format : .mp3, .wma, .acc, .wav, .snd, .sif, dan .midi. Music Player ini menggunakan file sebagai databasenya sehingga bisa dijalankan tanpa menggunakan software database lainnya.
+<br/><br/>Music Player ini terdiri dari 3 bagian yaitu : atas, tengah, dan bawah. Di bagian atas terdiri button open, stop, Clear All, minimaze, dan Close. Sedangkan bagian tengah hanya terdapat list lagu dari lagu yang di open. Pada bagian bawah terdiri dari button Shuffle, Repeat, Open Pause Next, Previous, dan volume, pada bagian ini bisa disebut juga bagian inti dari Music Player ini.
 
 ![overview](https://s19.postimg.org/ihgs0dms3/5_fix.jpg)
 
