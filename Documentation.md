@@ -21,7 +21,7 @@ Music Player ini adalah suatu software untuk memutar music, Music Player ini men
 ### Hapus Satu Persatu
 Untuk menghapus satu persatu list lagu dalam Music Player klik yang ingin dihapus lalu tekan "delete" pada keyboard. Delete akan berhasil jika dalam list lagu yang dipilih tidak sedang di putar.
 
-![Delete1](http://s19.postimg.org/w9gueh3bn/1_fix2.jpg)
+<p align="center">![Delete1](http://s19.postimg.org/w9gueh3bn/1_fix2.jpg)</p>
 
 ### Hapus Semua
 Mengapus semua dalam list lagu dengan cara klik button hapus pada bagian atas panel.
