@@ -1,8 +1,8 @@
 # Music Player
 
 * [Hapus](#hapus)
-* * [Hapus Satu-Persatu](#hapus-satu-persatu)
-* * [Hapus Semua](#hapus-semua)
+  * [Hapus Satu-Persatu](#hapus-satu-persatu)
+  * [Hapus Semua](#hapus-semua)
 
 ### Hapus
 ### Hapus Satu Persatu
